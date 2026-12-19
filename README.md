@@ -12,6 +12,8 @@ Aplicație nativă pentru macOS, construită în SwiftUI. Principiul de bază: n
 
 Toate versiunile și manualele: [Releases](https://github.com/seotoolpro/uninstallpro/releases)
 
+📖 Prezentare completă, ghid și noutăți: **[UninstallPro pe seotoolpro.ro](https://www.seotoolpro.ro/p/uninstallpro.html)**
+
 ## 🎬 Video UninstallPro
 
 [![UninstallPro: tutorial video pe YouTube](https://img.youtube.com/vi/ERq_hRpCEBg/maxresdefault.jpg)](https://youtu.be/ERq_hRpCEBg)
@@ -61,4 +63,4 @@ Ca să găsească toate resturile, UninstallPro are nevoie de **Acces complet la
 
 ---
 
-Autor: Marius Surdu · [seotoolpro.ro](https://seotoolpro.ro) · [TikTok @seotoolpro.ro](https://www.tiktok.com/@seotoolpro.ro)
+Autor: Marius Surdu · [seotoolpro.ro](https://www.seotoolpro.ro/) · [TikTok @seotoolpro.ro](https://www.tiktok.com/@seotoolpro.ro)
